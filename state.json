@@ -47,9 +47,9 @@
   "qty": 0.0012296462799511092,
   "contracts": null,
   "entry": 81324.2,
-  "funding": 1.1315440422546432,
+  "funding": 1.1345772112455663,
   "fees": 0.049999999999999996,
-  "accrued_at": 1797339781.38702,
+  "accrued_at": 1797361320.3315341,
   "paper": true
  },
  "capital_history": [
@@ -59,6 +59,6 @@
   }
  ],
  "cash": 93.786680886856,
- "last_check": 1797339781,
+ "last_check": 1797361320,
  "near_sma_day": 20755
 }
